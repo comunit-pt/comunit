@@ -1,7 +1,7 @@
 ---
 title: "Um retrato quantitativo do sector das Tecnologias de Informação"
 date: 2026-12-01
-author: JS
+author: PM
 assets:
 tags:
   - sector
