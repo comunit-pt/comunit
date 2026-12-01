@@ -232,6 +232,20 @@ button,
   margin-top: 1rem;
 }
 
+.post .stat {
+  margin: 2rem 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.post .stat strong {
+  font-size: clamp(3rem, 10vw, 4.5rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  margin-right: 0.25rem;
+}
+
 @media screen and (min-width: 1024px) {
   .post .post-image {
     /* Permitir que a imagem seja maior em ecrãs largos */
